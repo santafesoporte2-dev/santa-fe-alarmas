@@ -188,6 +188,44 @@
   </a>
 </div>
 
+    <!-- Nombre y apellido: máximo 60 caracteres -->
+<input
+  type="text"
+  name="nombre"
+  placeholder="Nombre y apellido"
+  maxlength="40"
+  required
+/>
+
+<!-- Correo: máximo 80 caracteres -->
+<input
+  type="email"
+  name="correo"
+  placeholder="Correo"
+  maxlength="50"
+  required
+/>
+
+<!-- Teléfono: solo números, máximo 10 dígitos -->
+<input
+  type="tel"
+  name="telefono"
+  placeholder="Teléfono (10 dígitos)"
+  maxlength="10"
+  inputmode="numeric"
+  pattern="[0-9]{10}"
+  required
+/>
+
+<!-- Ciudad: máximo 45 caracteres -->
+<input
+  type="text"
+  name="ciudad"
+  placeholder="Ciudad"
+  maxlength="45"
+  required
+/>
+
     <script src="js/main.js"></script>
 </body>
 </html>
