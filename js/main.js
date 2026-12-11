@@ -482,3 +482,12 @@ document.addEventListener("DOMContentLoaded", () => {
         if (e.key === 'Escape' && overlay.classList.contains('open')) closeModal();
     });
 })();
+
+(function () {
+  const telefonoInput = document.querySelector('input[name="telefono"]');
+  if (!telefonoInput) return;
+
+  telefonoInput.addEventListener("input", function () {
+    this.value = this.value.replace(/\D/g, "").slice(0, 10);
+  });
+})();
