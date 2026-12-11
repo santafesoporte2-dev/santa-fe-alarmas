@@ -1996,6 +1996,22 @@ header.scrolled .logo-link-combined {
     transition: background 0.2s ease;
 }
 
+/* Contenedor del carrusel */
+.carousel-container,
+.carousel-slide {
+    width: 100%;
+    height: auto; /* Evita altura fija que genera barras negras */
+    background-color: #ffffff; /* Opcional: si hay borde mínimo, se ve blanco como el banner */
+}
+
+/* Imagen del banner */
+.carousel-slide img {
+    display: block;
+    width: 100%;
+    height: auto; /* Mantiene la proporción exacta sin deformar ni dejar barras negras */
+    object-fit: contain;
+}
+
 .sf-legal-accept-btn:hover {
     background: #b80000;
 }
