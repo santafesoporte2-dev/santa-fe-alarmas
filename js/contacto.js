@@ -2,7 +2,7 @@
 // 1) Crea un formulario gratis en https://formspree.io (con tu correo de contacto)
 // 2) Copia tu URL, por ejemplo: https://formspree.io/f/xabcdwyz
 // 3) Pégala aquí reemplazando el texto de ejemplo.
-const FORMSPREE_URL = "https://formspree.io/f/xjywnlza";
+const FORMSPREE_URL = "https://formspree.io/f/mrpkoend";
 const WHATSAPP_NUMBER = "529933115363";
 
 document.addEventListener("DOMContentLoaded", () => {
